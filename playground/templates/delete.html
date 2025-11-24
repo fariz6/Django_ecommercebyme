@@ -1,0 +1,5 @@
+<p>Are you sure you want to delete this product?</p>
+<form action="{% url 'delete_product' item.id %}" method="POST">
+    {% csrf_token %}
+    <input type="submit" class="btn btn-danger" value="Delete Product" name="Submit">
+</form>
